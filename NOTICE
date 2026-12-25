@@ -1,0 +1,9 @@
+wjx-auto / wenjuanxin-vm
+Copyright (c) 2026 claycleayn
+
+This project is based on and inspired by ZainCheung/wenjuanxin
+(https://github.com/ZainCheung/wenjuanxin), licensed under the Apache License, Version 2.0.
+
+Modifications: rewritten as a userscript targeting the new 问卷星 (wjx.cn) answer page
+template (v.wjx.cn/vm/*.aspx), including new DOM filling logic, submit/complete-page
+loop handling, and the security-verification dialog flow.
