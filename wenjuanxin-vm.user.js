@@ -1,17 +1,17 @@
 // ==UserScript==
 // @name         问卷星自动答题（v.wjx.cn 新版页面）
-// @namespace    https://github.com/claycleayn/-
-// @version      1.2.0
+// @namespace    https://github.com/claycleayn/WJXAutoFillScript
+// @version      1.2.1
 // @description  适配 v.wjx.cn/vm/ 新版问卷页面：检测题目并让你配置每题选项的随机概率与主观题答案 → 自动作答（含矩阵表格题、滑块题、分页问卷）→ 提交 → 成功后自动返回重填；遇到安全校验时协助弹出验证码并在验证通过后自动继续
 // @match        https://v.wjx.cn/*
 // @match        https://www.wjx.cn/vm/*
 // @match        https://*.wjx.cn/*complete*
 // @run-at       document-idle
 // @grant        none
-// @homepageURL  https://github.com/claycleayn/-
-// @supportURL   https://github.com/claycleayn/-/issues
-// @downloadURL  https://raw.githubusercontent.com/claycleayn/-/main/wenjuanxin-vm.user.js
-// @updateURL    https://raw.githubusercontent.com/claycleayn/-/main/wenjuanxin-vm.user.js
+// @homepageURL  https://github.com/claycleayn/WJXAutoFillScript
+// @supportURL   https://github.com/claycleayn/WJXAutoFillScript/issues
+// @downloadURL  https://raw.githubusercontent.com/claycleayn/WJXAutoFillScript/main/wenjuanxin-vm.user.js
+// @updateURL    https://raw.githubusercontent.com/claycleayn/WJXAutoFillScript/main/wenjuanxin-vm.user.js
 // @license      Apache-2.0
 // ==/UserScript==
 //

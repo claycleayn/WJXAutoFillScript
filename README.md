@@ -8,7 +8,7 @@
 
 1. 浏览器安装 [Violentmonkey](https://addons.mozilla.org/firefox/addon/violentmonkey/) 或 Tampermonkey。
 2. 安装脚本：打开
-   `https://raw.githubusercontent.com/claycleayn/-/main/wenjuanxin-vm.user.js`
+   `https://raw.githubusercontent.com/claycleayn/WJXAutoFillScript/main/wenjuanxin-vm.user.js`
    （油猴会自动弹出安装页；也可以下载后拖进管理面板导入）。
 3. 打开任意 `https://v.wjx.cn/vm/xxx.aspx` 问卷链接，脚本会自动填完并提交，页面顶部有状态提示条。
 
